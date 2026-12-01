@@ -1,0 +1,33 @@
+# Training environment (.venv-train): ms-swift LoRA SFT. Python 3.12.13, CUDA 13.0 (torch cu130 wheels).
+# Direct dependencies with the exact versions of the environment the runs used (trimmed from `uv pip freeze`).
+# Install with `make setup-train`, which also builds the two CUDA extensions listed at the bottom.
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.19.0
+ms-swift==4.6.0
+peft==0.20.0
+deepspeed==0.19.9
+liger-kernel==0.8.5
+flash-linear-attention==0.6.0
+qwen-vl-utils==0.0.14
+# fla's gated-delta-rule backward refuses Triton 3.6 on Hopper unless tilelang is installed (it breaks vLLM, so the
+# inference environment must NOT have it)
+tilelang==0.1.9
+# vLLM was installed in the training environment as well and pins torch 2.11; training itself does not use it
+vllm==0.22.0
+datasets==4.8.4
+huggingface-hub==1.33.0
+numpy==2.3.5
+pandas==3.1.1
+pillow==13.0.0
+pyarrow==26.0.1
+pyyaml==6.0.3
+matplotlib==3.11.2
+imagehash==4.3.2
+ninja==1.13.2
+packaging==26.3
+# Built from source against this torch by `make setup-train` (needs nvcc 13.0, i.e. the CUDA/13.0.0 module), with
+# --no-build-isolation. flash-attn ignores TORCH_CUDA_ARCH_LIST and compiles 5 GPU architectures by default (>4 h);
+# FLASH_ATTN_CUDA_ARCHS=90 builds H100 only (7 min with 64 CPUs):
+#   flash-attn==2.8.3
+#   causal-conv1d @ git+https://github.com/Dao-AILab/causal-conv1d@cd81f0413cad2fc1e6f17e785ac39f59aae690cd

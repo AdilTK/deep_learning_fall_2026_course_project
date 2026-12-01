@@ -1,0 +1,12 @@
+base: train/base.yaml
+name: e2_qwen35-4b
+label: 4B_E2
+description: "E2: base Qwen3.5-4B -> LoRA on PathMMU (pathmmu_trainable); chosen adapter is merged for E3"
+model: Qwen/Qwen3.5-4B
+train_data: pathmmu_train.jsonl
+val_data: pathmmu_val.jsonl
+eval_steps: 100                  # PathMMU has ~8.4k examples: more frequent checkpoints
+save_steps: 100
+run_dir: e2_pathmmu/qwen35-4b
+merge_to: merged/e2_qwen35-4b
+chosen_step: 600

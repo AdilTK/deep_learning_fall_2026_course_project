@@ -1,0 +1,28 @@
+# LoRA SFT settings shared by all six runs (ms-swift 4.6.0). Only data, starting weights and eval/save steps differ.
+tuner_type: lora
+lora_rank: 16
+lora_alpha: 32
+target_modules: all-linear       # language model linear layers; the vision tower is frozen
+freeze_vit: true
+learning_rate: 1.0e-4
+warmup_ratio: 0.05
+num_train_epochs: 3
+nproc_per_node: 2                # GPUs (H100 80GB)
+per_device_train_batch_size: 8
+gradient_accumulation_steps: 2
+effective_batch: 32              # 2 x 8 x 2; keep at 32 if the GPU count changes
+max_length: 2048
+image_max_token_num: 1024        # env IMAGE_MAX_TOKEN_NUM
+torch_dtype: bfloat16
+add_non_thinking_prefix: true    # thinking off in training too
+loss_scale: ignore_empty_think
+attn_impl: flash_attention_2
+deepspeed: zero2
+save_total_limit: 10
+logging_steps: 10
+dataloader_num_workers: 8
+dataset_num_proc: 8
+seed: 42
+# Not set on the command line, so ms-swift 4.6.0 defaults applied (recorded in each run's args.json):
+# lr_scheduler_type cosine, weight_decay 0.1, AdamW (fused) betas (0.9, 0.95), eps 1e-8, max_grad_norm 1.0,
+# gradient_checkpointing true, data_seed 42.

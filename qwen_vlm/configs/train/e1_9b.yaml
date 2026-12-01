@@ -1,0 +1,11 @@
+base: train/base.yaml
+name: e1_qwen35-9b
+label: 9B_E1
+description: "E1: base Qwen3.5-9B -> LoRA on PathVQA"
+model: Qwen/Qwen3.5-9B
+train_data: pathvqa_train.jsonl
+val_data: pathvqa_val.jsonl
+eval_steps: 200
+save_steps: 200
+run_dir: e1_pathvqa/qwen35-9b
+chosen_step: 1200  # selected on PathVQA validation (see results/training/val_scores.csv)

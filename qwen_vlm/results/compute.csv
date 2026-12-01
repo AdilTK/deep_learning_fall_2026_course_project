@@ -1,0 +1,123 @@
+job_id,job_name,stage,model_size,n_gpus,elapsed_min,state
+36121,run_c0,other,,3,60.0,TIMEOUT
+37164,run_c0,other,,0,0.0,CANCELLED
+37165,run_c0,other,4B/9B,4,10.0,COMPLETED
+37746,run_c,phase1_inference,4B/7B/9B (all 5 Phase 1 variants),4,276.8,COMPLETED
+37940_0,run_j,judge,27B (judge),1,3.1,COMPLETED
+37940_1,run_j,judge,27B (judge),1,3.1,COMPLETED
+37940_2,run_j,judge,27B (judge),1,3.0,COMPLETED
+37940_3,run_j,judge,27B (judge),1,3.0,COMPLETED
+37944_0,run_j,judge,27B (judge),1,4.6,COMPLETED
+37944_1,run_j,judge,27B (judge),1,4.6,COMPLETED
+37944_2,run_j,judge,27B (judge),1,4.1,COMPLETED
+37944_3,run_j,judge,27B (judge),1,4.1,COMPLETED
+38205,prep_p,other,,1,0.1,COMPLETED
+38206,prep_b,other,,1,1.1,CANCELLED
+38207,prep_b,other,,1,0.1,CANCELLED
+38208,prep_b,other,,1,240.3,TIMEOUT
+38225,prep_b,other,,1,8.6,COMPLETED
+38343,run_i,test_inference,4B,1,1.6,FAILED
+38344,run_i,test_inference,4B,1,1.6,FAILED
+38345,run_i,test_inference,9B,1,1.6,FAILED
+38346,run_i,test_inference,9B,1,1.5,FAILED
+38347,run_i,test_inference,4B,1,18.4,COMPLETED
+38348,run_i,test_inference,4B,1,12.9,COMPLETED
+38349,run_i,test_inference,9B,1,14.9,COMPLETED
+38350,run_i,test_inference,9B,1,12.4,COMPLETED
+38351,run_t,other,4B,2,2.2,FAILED
+38353,run_j,judge,27B (judge),1,20.1,FAILED
+38361,run_t,other,4B,2,10.7,FAILED
+38437,run_t,other,4B,2,1.7,FAILED
+38439,run_t,other,4B,2,0.1,CANCELLED
+38441,run_t,other,4B,2,1.6,FAILED
+38443,run_t,other,4B,2,4.2,COMPLETED
+38444,run_s,other,4B,1,4.6,FAILED
+38450,run_s,other,4B,2,10.2,FAILED
+38458,run_t,train,4B,2,36.5,COMPLETED
+38459,run_s,select_merge,4B,2,47.7,FAILED
+38467,run_t,train,9B,2,47.4,COMPLETED
+38468,run_s,select_merge,9B,2,52.8,COMPLETED
+38469,run_t,train,9B,2,95.9,COMPLETED
+38470,run_s,validate,9B,2,56.1,COMPLETED
+38471,run_t,train,9B,2,95.4,COMPLETED
+38472,run_s,validate,9B,2,720.2,TIMEOUT
+38549,run_s,select_merge,4B,2,19.8,OUT_OF_MEMORY
+38641,run_t,train,4B,2,83.4,COMPLETED
+38642,run_s,validate,4B,2,720.1,TIMEOUT
+38888_0,run_s,validate,4B,1,12.2,COMPLETED
+38888_1,run_s,validate,4B,1,12.2,COMPLETED
+38888_2,run_s,validate,4B,1,12.2,COMPLETED
+38888_3,run_s,validate,4B,1,12.2,COMPLETED
+38888_4,run_s,validate,4B,1,35.1,COMPLETED
+38888_5,run_s,validate,4B,1,0.0,COMPLETED
+38888_6,run_s,validate,4B,1,36.7,FAILED
+38888_7,run_s,validate,4B,1,2.7,FAILED
+38888_8,run_s,validate,4B,1,44.2,COMPLETED
+38888_9,run_s,validate,4B,1,60.9,FAILED
+38888_10,run_s,validate,,1,0.0,COMPLETED
+38888_11,run_s,validate,,1,0.0,COMPLETED
+38893_0,run_s,validate,9B,1,43.8,FAILED
+38893_1,run_s,validate,9B,1,45.1,FAILED
+38893_2,run_s,validate,9B,1,56.7,COMPLETED
+38893_3,run_s,validate,9B,1,36.8,COMPLETED
+38893_4,run_s,validate,9B,1,0.0,COMPLETED
+38893_5,run_s,validate,9B,1,18.9,COMPLETED
+38893_6,run_s,validate,9B,1,47.5,COMPLETED
+38893_7,run_s,validate,9B,1,73.8,COMPLETED
+38893_8,run_s,validate,9B,1,33.4,COMPLETED
+38893_9,run_s,validate,9B,1,16.1,COMPLETED
+38893_10,run_s,validate,,1,0.0,COMPLETED
+38893_11,run_s,validate,,1,0.0,COMPLETED
+38937,run_t,train,4B,2,83.0,COMPLETED
+38936_0,run_s,validate,4B,1,0.0,COMPLETED
+38936_1,run_s,validate,4B,1,0.0,COMPLETED
+38936_2,run_s,validate,4B,1,0.0,COMPLETED
+38936_3,run_s,validate,4B,1,0.0,COMPLETED
+38936_4,run_s,validate,4B,1,0.0,COMPLETED
+38936_5,run_s,validate,4B,1,0.0,COMPLETED
+38936_6,run_s,validate,4B,1,15.0,COMPLETED
+38936_7,run_s,validate,4B,1,51.4,COMPLETED
+38936_8,run_s,validate,4B,1,0.0,COMPLETED
+38936_9,run_s,validate,4B,1,46.0,COMPLETED
+38936_10,run_s,validate,,1,0.0,COMPLETED
+38936_11,run_s,validate,,1,0.0,COMPLETED
+38938_0,run_s,validate,4B,1,32.7,COMPLETED
+38938_1,run_s,validate,4B,1,11.0,COMPLETED
+38938_2,run_s,validate,4B,1,13.7,COMPLETED
+38938_3,run_s,validate,4B,1,10.8,COMPLETED
+38938_4,run_s,validate,4B,1,22.0,COMPLETED
+38938_5,run_s,validate,4B,1,24.6,COMPLETED
+38938_6,run_s,validate,4B,1,71.0,FAILED
+38938_7,run_s,validate,4B,1,38.2,COMPLETED
+38938_8,run_s,validate,4B,1,19.6,COMPLETED
+38938_9,run_s,validate,4B,1,5.6,COMPLETED
+38938_10,run_s,validate,,1,0.0,COMPLETED
+38938_11,run_s,validate,,1,0.0,COMPLETED
+38941_0,run_s,validate,9B,1,39.8,COMPLETED
+38941_1,run_s,validate,9B,1,42.0,COMPLETED
+38941_2,run_s,validate,9B,1,0.0,COMPLETED
+38941_3,run_s,validate,9B,1,0.0,COMPLETED
+38941_4,run_s,validate,9B,1,0.0,COMPLETED
+38941_5,run_s,validate,9B,1,0.0,COMPLETED
+38941_6,run_s,validate,9B,1,0.0,COMPLETED
+38941_7,run_s,validate,9B,1,0.0,COMPLETED
+38941_8,run_s,validate,9B,1,0.0,COMPLETED
+38941_9,run_s,validate,9B,1,0.0,COMPLETED
+38941_10,run_s,validate,,1,0.0,COMPLETED
+38941_11,run_s,validate,,1,0.0,COMPLETED
+38942_0,run_e,test_inference,9B,1,20.0,COMPLETED
+38942_1,run_e,test_inference,9B,1,61.6,FAILED
+39056_0,run_e,test_inference,9B,1,0.0,COMPLETED
+39056_1,run_e,test_inference,9B,1,90.7,COMPLETED
+39057_0,run_e,test_inference,9B,1,4.8,COMPLETED
+39057_1,run_e,test_inference,9B,1,14.5,COMPLETED
+39058_0,run_e,test_inference,9B,1,4.9,COMPLETED
+39058_1,run_e,test_inference,9B,1,6.6,COMPLETED
+39059_0,run_e,test_inference,4B,1,4.8,COMPLETED
+39059_1,run_e,test_inference,4B,1,5.5,COMPLETED
+39094_6,run_s,validate,4B,1,5.4,COMPLETED
+39095_0,run_e,test_inference,4B,1,5.4,COMPLETED
+39095_1,run_e,test_inference,4B,1,8.0,COMPLETED
+39097,run_j,judge,27B (judge),1,8.9,COMPLETED
+39096_0,run_e,test_inference,4B,1,5.0,COMPLETED
+39096_1,run_e,test_inference,4B,1,93.5,COMPLETED

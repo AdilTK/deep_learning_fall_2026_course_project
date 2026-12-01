@@ -1,0 +1,25 @@
+# LLM judge for open-ended PathVQA answers. Text only, thinking off, greedy; one H100 (BF16 weights ~54 GB).
+model: Qwen/Qwen3.6-27B
+phase2:            # all Phase 2 test files (scripts/judge.py --phase 2)
+  strict: true     # verdict must be exactly "correct"
+  engine:
+    max_model_len: 4096
+    attention_backend: FLASHINFER
+    generation_config: vllm
+    gpu_memory_utilization: 0.92
+    seed: 0
+    language_model_only: true
+    max_num_seqs: 256   # hybrid model: one Mamba cache block per running sequence; one H100 fits ~350
+  sampling: {temperature: 0.0, max_tokens: 5}
+phase1:            # Phase 1 raw outputs (scripts/judge.py --phase 1), 4 shards
+  strict: false    # verdict counted correct if it starts with "correct"
+  nshards: 4
+  engine:
+    max_model_len: 8192
+    attention_backend: FLASHINFER
+    generation_config: vllm
+    gpu_memory_utilization: 0.92
+    seed: 0
+    max_num_seqs: 256
+    limit_mm_per_prompt: {image: 0, video: 0}
+  sampling: {temperature: 0.0, max_tokens: 8}

@@ -1,0 +1,6 @@
+base: zeroshot/base.yaml
+name: qwen3.5-9b
+label: p1_9B
+model: Qwen/Qwen3.5-9B
+enable_thinking: false
+# thinking off still sometimes reasons before the letter (a 256-token limit cut 15% of replies in the smoke test)

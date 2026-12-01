@@ -1,0 +1,11 @@
+# Phase 2 inference (baselines, validation of every checkpoint, test): swift infer with the vLLM backend, so image
+# preprocessing matches training. Identical for every model, split and checkpoint.
+image_max_token_num: 1024        # env IMAGE_MAX_TOKEN_NUM
+enable_thinking: false
+temperature: 0                   # greedy
+max_new_tokens: 64
+vllm_max_model_len: 8192
+vllm_gpu_memory_utilization: 0.88
+vllm_engine_kwargs: '{"attention_backend": "FLASHINFER"}'
+seed: 42                         # swift's default; passed explicitly (decoding is greedy, so it has no effect)
+timeout_min: 90                  # a hung engine is killed after 90 min and retried once (SLURM wrappers)

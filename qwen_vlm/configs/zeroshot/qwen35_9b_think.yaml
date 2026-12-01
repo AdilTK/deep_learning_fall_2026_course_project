@@ -1,0 +1,7 @@
+base: zeroshot/base.yaml
+name: qwen3.5-9b-think
+label: p1_9B_think
+model: Qwen/Qwen3.5-9B
+enable_thinking: true
+# 32k output tokens = model-card recommendation; replies cut off before </think> count as unparseable
+sampling: {temperature: 0.0, repetition_penalty: 1.0, presence_penalty: 0.0, max_tokens: 32768}

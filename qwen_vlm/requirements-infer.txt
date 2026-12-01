@@ -1,0 +1,23 @@
+# Inference environment (.venv-infer): vLLM inference (swift infer, zero-shot, judge), LoRA merging, scoring.
+# Python 3.12.13, CUDA 13.0 (torch cu130 wheels). Exact versions of the environment the runs used, trimmed to direct
+# dependencies. NO tilelang: it ships a stub libcudart that vLLM's CUDA wrapper picks up instead of the real runtime
+# ("undefined symbol: cudaDeviceReset"). vLLM pulls it in as a dependency, so `make setup-infer` uninstalls it.
+vllm==0.22.0
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.19.0
+ms-swift==4.6.0
+peft==0.20.0
+flashinfer-python==0.6.11.post2
+flashinfer-cubin==0.6.11.post2
+flash-linear-attention==0.6.0
+qwen-vl-utils==0.0.14
+datasets==4.8.4
+huggingface-hub==1.33.0
+numpy==2.3.5
+pandas==3.1.1
+pillow==13.0.0
+pyarrow==26.0.1
+pyyaml==6.0.3
+matplotlib==3.11.2
+ninja==1.13.2

@@ -1,0 +1,46 @@
+# environments
+.venv*/
+venv/
+env/
+# caches
+__pycache__/
+*.egg-info/
+build/
+dist/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+# data (never commit datasets; data/sample/ is the only exception)
+!/data/
+data/*
+!data/sample/
+data/raw/
+# models, checkpoints, pipeline outputs
+models/
+output/
+checkpoints/
+work/
+release/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+# logs
+logs/
+*.out
+*.err
+*.log
+# secrets
+.env
+.env.*
+*.token
+*token*.txt
+.netrc
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.huggingface/

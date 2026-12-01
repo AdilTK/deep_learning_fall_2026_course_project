@@ -1,0 +1,12 @@
+# Dataset: Hugging Face mirror combining PathMMU and PathVQA.
+repo_id: nursultandev/pathmmu-pathvqa
+# Phase 2 (fine-tuning): configs pathmmu_trainable + pathvqa at this pinned revision.
+revision: 73858c3002eae247ebad38278da4071cbaa5f808
+phase2_include: ["data/pathmmu_trainable/*.parquet", "data/pathvqa/*.parquet", "README.md", "SOURCE_TERMS.md", "metadata/*"]
+# Phase 1 (zero-shot) was downloaded on 2026-11-02 without a pinned revision; the snapshot it used is this commit
+# (recorded in the download metadata). It holds the original `pathmmu` config (test split: 8,521 questions, 84
+# without an image) and `pathvqa`.
+zeroshot_revision: 03d0329875909269b236b9c0e68a2e9fdbc0e4dd
+zeroshot_include: ["data/pathmmu/test-*.parquet", "data/pathvqa/test-*.parquet", "README.md", "SOURCE_TERMS.md"]
+# Model weights (pre-download them; compute nodes then run with HF_HUB_OFFLINE=1)
+models: [Qwen/Qwen3.5-4B, Qwen/Qwen3.5-9B, WenchuanZhang/Patho-R1-7B, Qwen/Qwen3.6-27B]

@@ -1,0 +1,11 @@
+base: train/base.yaml
+name: e3_qwen35-4b
+label: 4B_E3
+description: "E3: Qwen3.5-4B + chosen E2 adapter (merged) -> new LoRA on PathVQA, E1 settings"
+model: merged:e2_qwen35-4b     # $PVQ_OUTPUT_DIR/merged/e2_qwen35-4b, written by scripts/merge.py
+train_data: pathvqa_train.jsonl
+val_data: pathvqa_val.jsonl
+eval_steps: 200
+save_steps: 200
+run_dir: e3_pathmmu_pathvqa/qwen35-4b
+chosen_step: 1000

@@ -1,0 +1,407 @@
+{
+ "patho-r1-7b": {
+  "pathmmu": {
+   "acc": 62.90150527438663,
+   "correct": 5307.0,
+   "n": 8437,
+   "unparsed": 8
+  },
+  "pathmmu/Atlas": {
+   "acc": 75.46933667083854,
+   "correct": 603.0,
+   "n": 799,
+   "unparsed": 0
+  },
+  "pathmmu/EduContent": {
+   "acc": 67.7361853832442,
+   "correct": 1140.0,
+   "n": 1683,
+   "unparsed": 0
+  },
+  "pathmmu/PathCLS": {
+   "acc": 42.58578431372549,
+   "correct": 695.0,
+   "n": 1632,
+   "unparsed": 8
+  },
+  "pathmmu/PubMed": {
+   "acc": 65.84140653031933,
+   "correct": 1835.0,
+   "n": 2787,
+   "unparsed": 0
+  },
+  "pathmmu/SocialPath": {
+   "acc": 67.31770833333334,
+   "correct": 1034.0,
+   "n": 1536,
+   "unparsed": 0
+  },
+  "pathvqa": {
+   "acc": 19.422533115046882,
+   "correct": 1305.0,
+   "n": 6719,
+   "unparsed": 1240
+  },
+  "pathvqa_judge": {
+   "acc": 32.207173686560495,
+   "correct": 2164.0,
+   "n": 6719,
+   "unparsed": 1240
+  },
+  "pathvqa_open": {
+   "acc": 0.0,
+   "correct": 0.0,
+   "n": 3357,
+   "unparsed": 2
+  },
+  "pathvqa_open_judge": {
+   "acc": 25.588322907357757,
+   "correct": 859.0,
+   "n": 3357,
+   "unparsed": 2
+  },
+  "pathvqa_open_recall": {
+   "acc": 18.058495787014138,
+   "correct": 606.2237035700647,
+   "n": 3357,
+   "unparsed": 2
+  },
+  "pathvqa_recall": {
+   "acc": 28.445061818277477,
+   "correct": 1911.223703570064,
+   "n": 6719,
+   "unparsed": 1240
+  },
+  "pathvqa_yesno": {
+   "acc": 38.81618084473528,
+   "correct": 1305.0,
+   "n": 3362,
+   "unparsed": 1238
+  },
+  "_truncated": 0
+ },
+ "qwen3.5-4b-think": {
+  "pathmmu": {
+   "acc": 65.9239066018727,
+   "correct": 5562.0,
+   "n": 8437,
+   "unparsed": 449
+  },
+  "pathmmu/Atlas": {
+   "acc": 72.46558197747184,
+   "correct": 579.0,
+   "n": 799,
+   "unparsed": 32
+  },
+  "pathmmu/EduContent": {
+   "acc": 66.1319073083779,
+   "correct": 1113.0,
+   "n": 1683,
+   "unparsed": 101
+  },
+  "pathmmu/PathCLS": {
+   "acc": 61.58088235294118,
+   "correct": 1005.0,
+   "n": 1632,
+   "unparsed": 97
+  },
+  "pathmmu/PubMed": {
+   "acc": 66.77430929314674,
+   "correct": 1861.0,
+   "n": 2787,
+   "unparsed": 131
+  },
+  "pathmmu/SocialPath": {
+   "acc": 65.36458333333334,
+   "correct": 1004.0,
+   "n": 1536,
+   "unparsed": 88
+  },
+  "pathvqa": {
+   "acc": 33.51689239470159,
+   "correct": 2252.0,
+   "n": 6719,
+   "unparsed": 1187
+  },
+  "pathvqa_judge": {
+   "acc": 39.336210745646675,
+   "correct": 2643.0,
+   "n": 6719,
+   "unparsed": 1187
+  },
+  "pathvqa_open": {
+   "acc": 3.0980041703902295,
+   "correct": 104.0,
+   "n": 3357,
+   "unparsed": 774
+  },
+  "pathvqa_open_judge": {
+   "acc": 14.745308310991955,
+   "correct": 495.0,
+   "n": 3357,
+   "unparsed": 774
+  },
+  "pathvqa_open_recall": {
+   "acc": 6.97694148331465,
+   "correct": 234.2159255948728,
+   "n": 3357,
+   "unparsed": 774
+  },
+  "pathvqa_recall": {
+   "acc": 35.45491777935514,
+   "correct": 2382.2159255948723,
+   "n": 6719,
+   "unparsed": 1187
+  },
+  "pathvqa_yesno": {
+   "acc": 63.890541344437835,
+   "correct": 2148.0,
+   "n": 3362,
+   "unparsed": 413
+  },
+  "_truncated": 1583
+ },
+ "qwen3.5-4b": {
+  "pathmmu": {
+   "acc": 64.8216190589072,
+   "correct": 5469.0,
+   "n": 8437,
+   "unparsed": 72
+  },
+  "pathmmu/Atlas": {
+   "acc": 73.21652065081352,
+   "correct": 585.0,
+   "n": 799,
+   "unparsed": 3
+  },
+  "pathmmu/EduContent": {
+   "acc": 65.71598336304218,
+   "correct": 1106.0,
+   "n": 1683,
+   "unparsed": 20
+  },
+  "pathmmu/PathCLS": {
+   "acc": 56.61764705882353,
+   "correct": 924.0,
+   "n": 1632,
+   "unparsed": 2
+  },
+  "pathmmu/PubMed": {
+   "acc": 66.30785791173305,
+   "correct": 1848.0,
+   "n": 2787,
+   "unparsed": 25
+  },
+  "pathmmu/SocialPath": {
+   "acc": 65.49479166666666,
+   "correct": 1006.0,
+   "n": 1536,
+   "unparsed": 22
+  },
+  "pathvqa": {
+   "acc": 38.75576722726596,
+   "correct": 2604.0,
+   "n": 6719,
+   "unparsed": 8
+  },
+  "pathvqa_judge": {
+   "acc": 43.81604405417473,
+   "correct": 2944.0,
+   "n": 6719,
+   "unparsed": 8
+  },
+  "pathvqa_open": {
+   "acc": 4.498063747393506,
+   "correct": 151.0,
+   "n": 3357,
+   "unparsed": 3
+  },
+  "pathvqa_open_judge": {
+   "acc": 14.626154304438488,
+   "correct": 491.0,
+   "n": 3357,
+   "unparsed": 3
+  },
+  "pathvqa_open_recall": {
+   "acc": 6.823524300442127,
+   "correct": 229.06571076584223,
+   "n": 3357,
+   "unparsed": 3
+  },
+  "pathvqa_recall": {
+   "acc": 39.91763224833817,
+   "correct": 2682.0657107658417,
+   "n": 6719,
+   "unparsed": 8
+  },
+  "pathvqa_yesno": {
+   "acc": 72.96252230814991,
+   "correct": 2453.0,
+   "n": 3362,
+   "unparsed": 5
+  },
+  "_truncated": 72
+ },
+ "qwen3.5-9b-think": {
+  "pathmmu": {
+   "acc": 69.00557070048595,
+   "correct": 5822.0,
+   "n": 8437,
+   "unparsed": 256
+  },
+  "pathmmu/Atlas": {
+   "acc": 76.59574468085107,
+   "correct": 612.0,
+   "n": 799,
+   "unparsed": 13
+  },
+  "pathmmu/EduContent": {
+   "acc": 68.56803327391563,
+   "correct": 1154.0,
+   "n": 1683,
+   "unparsed": 56
+  },
+  "pathmmu/PathCLS": {
+   "acc": 62.806372549019606,
+   "correct": 1025.0,
+   "n": 1632,
+   "unparsed": 34
+  },
+  "pathmmu/PubMed": {
+   "acc": 70.75708647290993,
+   "correct": 1972.0,
+   "n": 2787,
+   "unparsed": 93
+  },
+  "pathmmu/SocialPath": {
+   "acc": 68.9453125,
+   "correct": 1059.0,
+   "n": 1536,
+   "unparsed": 60
+  },
+  "pathvqa": {
+   "acc": 35.13915761273999,
+   "correct": 2361.0,
+   "n": 6719,
+   "unparsed": 879
+  },
+  "pathvqa_judge": {
+   "acc": 41.419854144962045,
+   "correct": 2783.0,
+   "n": 6719,
+   "unparsed": 879
+  },
+  "pathvqa_open": {
+   "acc": 3.842716711349419,
+   "correct": 129.0,
+   "n": 3357,
+   "unparsed": 545
+  },
+  "pathvqa_open_judge": {
+   "acc": 16.413464402740544,
+   "correct": 551.0,
+   "n": 3357,
+   "unparsed": 545
+  },
+  "pathvqa_open_recall": {
+   "acc": 8.15477906994983,
+   "correct": 273.7559333782158,
+   "n": 3357,
+   "unparsed": 545
+  },
+  "pathvqa_recall": {
+   "acc": 37.29358436342036,
+   "correct": 2505.7559333782137,
+   "n": 6719,
+   "unparsed": 879
+  },
+  "pathvqa_yesno": {
+   "acc": 66.38905413444378,
+   "correct": 2232.0,
+   "n": 3362,
+   "unparsed": 334
+  },
+  "_truncated": 1059
+ },
+ "qwen3.5-9b": {
+  "pathmmu": {
+   "acc": 68.48405831456678,
+   "correct": 5778.0,
+   "n": 8437,
+   "unparsed": 52
+  },
+  "pathmmu/Atlas": {
+   "acc": 75.46933667083854,
+   "correct": 603.0,
+   "n": 799,
+   "unparsed": 4
+  },
+  "pathmmu/EduContent": {
+   "acc": 69.57813428401664,
+   "correct": 1171.0,
+   "n": 1683,
+   "unparsed": 9
+  },
+  "pathmmu/PathCLS": {
+   "acc": 58.45588235294118,
+   "correct": 954.0,
+   "n": 1632,
+   "unparsed": 1
+  },
+  "pathmmu/PubMed": {
+   "acc": 71.15177610333691,
+   "correct": 1983.0,
+   "n": 2787,
+   "unparsed": 20
+  },
+  "pathmmu/SocialPath": {
+   "acc": 69.46614583333334,
+   "correct": 1067.0,
+   "n": 1536,
+   "unparsed": 18
+  },
+  "pathvqa": {
+   "acc": 39.604107754130084,
+   "correct": 2661.0,
+   "n": 6719,
+   "unparsed": 10
+  },
+  "pathvqa_judge": {
+   "acc": 45.884804286352136,
+   "correct": 3083.0,
+   "n": 6719,
+   "unparsed": 10
+  },
+  "pathvqa_open": {
+   "acc": 6.404527852249031,
+   "correct": 215.0,
+   "n": 3357,
+   "unparsed": 2
+  },
+  "pathvqa_open_judge": {
+   "acc": 18.975275543640155,
+   "correct": 637.0,
+   "n": 3357,
+   "unparsed": 2
+  },
+  "pathvqa_open_recall": {
+   "acc": 9.340237894619431,
+   "correct": 313.5517861223743,
+   "n": 3357,
+   "unparsed": 2
+  },
+  "pathvqa_recall": {
+   "acc": 41.070870458734525,
+   "correct": 2759.551786122373,
+   "n": 6719,
+   "unparsed": 10
+  },
+  "pathvqa_yesno": {
+   "acc": 72.75431290898274,
+   "correct": 2446.0,
+   "n": 3362,
+   "unparsed": 8
+  },
+  "_truncated": 52
+ }
+}

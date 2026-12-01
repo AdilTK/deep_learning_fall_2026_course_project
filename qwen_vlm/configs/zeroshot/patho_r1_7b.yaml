@@ -1,0 +1,6 @@
+base: zeroshot/base.yaml
+name: patho-r1-7b
+label: p1_pathoR1
+model: WenchuanZhang/Patho-R1-7B
+# model-card chain-of-thought system prompt (prompts.PATHO_R1_SYSTEM); the answer is taken from <answer> tags
+system_prompt: patho_r1
