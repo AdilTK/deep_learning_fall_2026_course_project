@@ -1,0 +1,9 @@
+dataset,run,setting,device,minutes,timing_scope
+PathVQA,P-G1-s0,Global fusion,Apple MPS,18.07,Recorded training loop
+PathVQA,P-T0-s0,Text only,Apple MPS,18.79,Recorded training loop
+PathVQA,B2-P-TF4-s0,Four-block fusion,Apple MPS,47.91,Recorded training loop
+PathVQA,E3-P-M5-cls128-s0,Five-view component,Apple MPS,3.01,Recorded training loop
+PathMMU,M-G1-s0,Global fusion,Apple MPS,0.77,Recorded training loop
+PathMMU,M-T0-s0,Text only,Apple MPS,0.59,Recorded training loop
+PathMMU,B1-M-TF4-s0,Four-block fusion,Apple MPS,9.63,Recorded training loop
+PathMMU,D1-M-TF4-TEXT2-s0,Text-block tuning,Apple MPS,68.28,Recorded training loop

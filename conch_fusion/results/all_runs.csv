@@ -1,0 +1,49 @@
+run,test_dataset,measure,correct,questions,accuracy_pct
+P-Q5-s0,PathVQA,Normalized exact match,3716,6719,55.31
+P-Q5-s0,PathMMU,Option accuracy,336,1165,28.84
+P-A5-s0,PathVQA,Normalized exact match,3715,6719,55.29
+P-A5-s0,PathMMU,Option accuracy,344,1165,29.53
+P-M5-s0,PathVQA,Normalized exact match,3857,6719,57.40
+P-M5-s0,PathMMU,Option accuracy,335,1165,28.76
+P-G1-s0,PathVQA,Normalized exact match,3822,6719,56.88
+P-G1-s0,PathMMU,Option accuracy,312,1165,26.78
+P-T0-s0,PathVQA,Normalized exact match,3218,6719,47.89
+P-T0-s0,PathMMU,Option accuracy,283,1165,24.29
+M-Q5-s0,PathVQA,Normalized exact match,1,6719,0.01
+M-Q5-s0,PathMMU,Option accuracy,593,1165,50.90
+M-A5-s0,PathVQA,Normalized exact match,0,6719,0.00
+M-A5-s0,PathMMU,Option accuracy,586,1165,50.30
+M-M5-s0,PathVQA,Normalized exact match,0,6719,0.00
+M-M5-s0,PathMMU,Option accuracy,581,1165,49.87
+M-G1-s0,PathVQA,Normalized exact match,0,6719,0.00
+M-G1-s0,PathMMU,Option accuracy,590,1165,50.64
+M-T0-s0,PathVQA,Normalized exact match,0,6719,0.00
+M-T0-s0,PathMMU,Option accuracy,415,1165,35.62
+S-Q5-s0,PathVQA,Normalized exact match,2199,6719,32.73
+S-Q5-s0,PathMMU,Option accuracy,573,1165,49.18
+S-A5-s0,PathVQA,Normalized exact match,2206,6719,32.83
+S-A5-s0,PathMMU,Option accuracy,569,1165,48.84
+S-M5-s0,PathVQA,Normalized exact match,1281,6719,19.07
+S-M5-s0,PathMMU,Option accuracy,548,1165,47.04
+S-G1-s0,PathVQA,Normalized exact match,1342,6719,19.97
+S-G1-s0,PathMMU,Option accuracy,568,1165,48.76
+S-T0-s0,PathVQA,Normalized exact match,1019,6719,15.17
+S-T0-s0,PathMMU,Option accuracy,375,1165,32.19
+E1-P-M5-reg-s0,PathVQA,Normalized exact match,3852,6719,57.33
+E2-M-G1-reg-s0,PathMMU,Option accuracy,603,1165,51.76
+E3-P-M5-cls128-s0,PathVQA,Normalized exact match,3874,6719,57.66
+E4-M-G1-joint-s0,PathMMU,Option accuracy,633,1165,54.33
+B1-M-TF4-s0,PathMMU,Option accuracy,634,1165,54.42
+B2-P-TF4-s0,PathVQA,Normalized exact match,4263,6719,63.45
+C1-M-ENS-s0,PathMMU,Option accuracy,634,1165,54.42
+C2-P-ENS-s0,PathVQA,Normalized exact match,4284,6719,63.76
+C3-P-TF4-60-s0,PathVQA,Normalized exact match,4178,6719,62.18
+C4-M-OPTION196-s0,PathMMU,Option accuracy,607,1165,52.10
+C5-P-TF4-784-60-s0,PathVQA,Normalized exact match,4196,6719,62.45
+C6-M-OPTION784-s0,PathMMU,Option accuracy,599,1165,51.42
+D0-M-TF4-CONT-s0,PathMMU,Option accuracy,627,1165,53.82
+D1-M-TF4-TEXT2-s0,PathMMU,Option accuracy,640,1165,54.94
+D2-M-TF4-VISION2-s0,PathMMU,Option accuracy,629,1165,53.99
+D0-P-TF4-CONT-s0,PathVQA,Normalized exact match,4263,6719,63.45
+D1-P-TF4-TEXT2-s0,PathVQA,Normalized exact match,4244,6719,63.16
+D2-P-TF4-VISION2-s0,PathVQA,Normalized exact match,4263,6719,63.45

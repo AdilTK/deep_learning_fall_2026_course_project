@@ -1,0 +1,119 @@
+{
+  "source_archive": "PathVQA.zip",
+  "base_model": {
+    "repository": "MahmoodLab/CONCH",
+    "checkpoint_sha256": "40a9644b9ba0e83a74576e0a5e5f7313599fa9c9cdaf3c20f8a3e271b0e9ae7c"
+  },
+  "public_release": {
+    "repo_id": "nursultandev/pathology-vqa-conch-fusion",
+    "url": "https://huggingface.co/nursultandev/pathology-vqa-conch-fusion",
+    "revision": "efe32dd640ca1c59b86b6e1a860ba8973bc1ed3d",
+    "files": [
+      {
+        "filename": "pathvqa_four_block_token_fusion.pt",
+        "sha256": "4b1053785f552fe890621d6b499949028c51fdbc2570241798de2319690f11bc"
+      },
+      {
+        "filename": "pathvqa_five_view_classifier.pt",
+        "sha256": "7c78d2405cdd06c04d9081aed9e06050500e94bfb123c9b71376ee2247cbc956"
+      },
+      {
+        "filename": "pathmmu_four_block_token_fusion.pt",
+        "sha256": "e5aeb1a71b8570d68cecc708283201a8a54fcfdc4bd89388ffe471a4f1cd0772"
+      },
+      {
+        "filename": "pathvqa_ensemble.json",
+        "sha256": "f43bf645130a95fd0b5ef358205af2d8cb121cea82be61d3382e2e7b7b97458c"
+      }
+    ]
+  },
+  "selected_checkpoints": [
+    {
+      "filename": "pathvqa_four_block_token_fusion.pt",
+      "availability": "public_inference_export",
+      "run": "B2-P-TF4-s0",
+      "selected_epoch": 30,
+      "archive_member": "PathVQA/artifacts/b1_b2_tf4_v1/runs/B2-P-TF4-s0/best.pt",
+      "sha256": "2a0d0f6001ea9cb22d70263c0b14d3fc53ab48bac54ff5938515abfffa679b6b"
+    },
+    {
+      "filename": "pathmmu_four_block_token_fusion.pt",
+      "availability": "public_inference_export",
+      "run": "B1-M-TF4-s0",
+      "selected_epoch": 7,
+      "archive_member": "PathVQA/artifacts/b1_b2_tf4_v1/runs/B1-M-TF4-s0/best.pt",
+      "sha256": "80da8b6f981da0091a175da7eb69451b47d4bbe5405e72f5b36f3a89008f8462"
+    },
+    {
+      "filename": "pathmmu_token_fusion_text_tuned.pt",
+      "availability": "local_only",
+      "run": "D1-M-TF4-TEXT2-s0",
+      "selected_epoch": 5,
+      "archive_member": "PathVQA/artifacts/d012_conch_adaptation_v1/runs/D1-M-TF4-TEXT2-s0/best.pt",
+      "sha256": "2e9f6964cfc3e32911dcbccda3f544f6c02a779a76ab66d4fe6a3bd11e0598e0"
+    },
+    {
+      "filename": "pathvqa_five_view_classifier.pt",
+      "availability": "public_inference_export",
+      "run": "E3-P-M5-cls128-s0",
+      "selected_epoch": 29,
+      "archive_member": "PathVQA/artifacts/e1_e4_v1/runs/E3-P-M5-cls128-s0/best.pt",
+      "sha256": "34c0697191ac5c9b2f2ae1fdb36b7ae3a6a58924865c12b0c45bfceca4e852dc"
+    }
+  ],
+  "pathvqa_ensemble": {
+    "run": "C2-P-ENS-s0",
+    "selection_member": "PathVQA/artifacts/cnext_v1/runs/C2-P-ENS-s0/selection.json",
+    "selection_file_sha256": "7742eebec15681e14852aa68b21eac9f30e158124cead8926b64dc5da32e469e",
+    "mixing_space": "probabilities after temperature scaling",
+    "components": [
+      {
+        "run": "B2-P-TF4-s0",
+        "temperature": 1.5,
+        "weight": 0.6
+      },
+      {
+        "run": "E3-P-M5-cls128-s0",
+        "temperature": 1.5,
+        "weight": 0.4
+      }
+    ]
+  },
+  "pathmmu_text_adaptation": {
+    "run": "D1-M-TF4-TEXT2-s0",
+    "parent": "B1-M-TF4-s0",
+    "head_state_sha256": "a92ce79352434ae016d557a5de78006ab7c3757bfd0c2b42c1329d3d2dc99883",
+    "text_state_sha256": "90a8aa57fbbd61f1fd16ff25eb0c051b7c65105ea7c26df8e92ecd8d35c7bcfe",
+    "vision_state_sha256": "7f67cdbf8bce8c71cc27e969ce5395f7b3387cecc34e1fb94ee075025ec0b72f"
+  },
+  "baseline_checkpoints": [
+    {
+      "filename": "pathvqa_global_image_text_fusion.pt",
+      "run": "P-G1-s0",
+      "selected_epoch": 21,
+      "archive_member": "PathVQA/artifacts/runs/P-G1-s0/best.pt",
+      "sha256": "19a9b2bb57e5c206220b15cde36569786000519ae4b7cca0000449c69a3da220"
+    },
+    {
+      "filename": "pathvqa_text_only.pt",
+      "run": "P-T0-s0",
+      "selected_epoch": 28,
+      "archive_member": "PathVQA/artifacts/runs/P-T0-s0/best.pt",
+      "sha256": "eb51ef274ca4db93f1d1ca7ab23ef4969f101069c5c2956a72ed52d19f6ae2cd"
+    },
+    {
+      "filename": "pathmmu_global_image_text_fusion.pt",
+      "run": "M-G1-s0",
+      "selected_epoch": 7,
+      "archive_member": "PathVQA/artifacts/runs/M-G1-s0/best.pt",
+      "sha256": "7cb343d96de79cf4b154dabb85ec32313fac31dc3452749624fa1af06621b652"
+    },
+    {
+      "filename": "pathmmu_text_only.pt",
+      "run": "M-T0-s0",
+      "selected_epoch": 6,
+      "archive_member": "PathVQA/artifacts/runs/M-T0-s0/best.pt",
+      "sha256": "23a1fd73844774c4eabe61ff050c28218f5ef3e5de82e1eadccb427b1a53712a"
+    }
+  ]
+}

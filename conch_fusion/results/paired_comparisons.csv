@@ -1,0 +1,5 @@
+dataset,comparison,difference_pp,ci95_low_pp,ci95_high_pp,bootstrap_replicates
+PathVQA,Question–image token fusion vs five-view image classifier,5.7896,4.8085,6.8673,2000
+PathVQA,Validation-weighted ensemble vs token fusion,0.3125,-0.0607,0.6816,2000
+PathMMU,Question–image token fusion vs global image and text embeddings,3.7768,1.146,6.4434,2000
+PathMMU,Fine-tuning final two text blocks vs same-budget head-only continuation,1.1159,-0.4277,2.6499,2000

@@ -1,0 +1,13 @@
+{
+  "seed": 0,
+  "epochs": 30,
+  "patience": 5,
+  "learning_rate": 0.0003,
+  "matrix_weight_decay": 0.05,
+  "dropout": 0.4,
+  "effective_batch": 64,
+  "microbatch": 8,
+  "gradient_clip_norm": 1.0,
+  "temperatures": [0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 5.0, 10.0],
+  "weights": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+}

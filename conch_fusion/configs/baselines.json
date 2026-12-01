@@ -1,0 +1,13 @@
+{
+  "seed": 0,
+  "hidden_dim": 256,
+  "dropout": 0.2,
+  "epochs": 30,
+  "patience": 5,
+  "effective_batch": 64,
+  "microbatch": 8,
+  "candidate_chunk": 256,
+  "learning_rate": 0.0003,
+  "matrix_weight_decay": 0.01,
+  "gradient_clip_norm": 1.0
+}

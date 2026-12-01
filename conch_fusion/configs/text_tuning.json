@@ -1,0 +1,12 @@
+{
+  "seed": 0,
+  "epochs": 10,
+  "head_learning_rate": 0.00003,
+  "encoder_learning_rate": 0.00001,
+  "warmup_fraction": 0.05,
+  "final_lr_fraction": 0.1,
+  "matrix_weight_decay": 0.01,
+  "effective_batch": 64,
+  "microbatch": 4,
+  "gradient_clip_norm": 1.0
+}

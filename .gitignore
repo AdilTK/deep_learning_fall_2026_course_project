@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+.venv/
+.env
+.env.*
+data/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.parquet
+*.zip

@@ -1,0 +1,29 @@
+dataset,run,subset,questions,correct,accuracy_pct
+PathVQA,P-T0-s0,Yes/no,3362,2758,82.03
+PathVQA,P-T0-s0,Open exact match,3357,460,13.70
+PathVQA,P-G1-s0,Yes/no,3362,2794,83.11
+PathVQA,P-G1-s0,Open exact match,3357,1028,30.62
+PathVQA,B2-P-TF4-s0,Yes/no,3362,3010,89.53
+PathVQA,B2-P-TF4-s0,Open exact match,3357,1253,37.32
+PathVQA,C2-P-ENS-s0,Yes/no,3362,3017,89.74
+PathVQA,C2-P-ENS-s0,Open exact match,3357,1267,37.74
+PathMMU,M-T0-s0,PubMed,281,96,34.16
+PathMMU,M-T0-s0,SocialPath,244,91,37.30
+PathMMU,M-T0-s0,EduContent,255,104,40.78
+PathMMU,M-T0-s0,PathCLS,177,39,22.03
+PathMMU,M-T0-s0,Atlas,208,85,40.87
+PathMMU,M-G1-s0,PubMed,281,114,40.57
+PathMMU,M-G1-s0,SocialPath,244,93,38.11
+PathMMU,M-G1-s0,EduContent,255,118,46.27
+PathMMU,M-G1-s0,PathCLS,177,153,86.44
+PathMMU,M-G1-s0,Atlas,208,112,53.85
+PathMMU,B1-M-TF4-s0,PubMed,281,126,44.84
+PathMMU,B1-M-TF4-s0,SocialPath,244,103,42.21
+PathMMU,B1-M-TF4-s0,EduContent,255,127,49.80
+PathMMU,B1-M-TF4-s0,PathCLS,177,163,92.09
+PathMMU,B1-M-TF4-s0,Atlas,208,115,55.29
+PathMMU,D1-M-TF4-TEXT2-s0,PubMed,281,126,44.84
+PathMMU,D1-M-TF4-TEXT2-s0,SocialPath,244,102,41.80
+PathMMU,D1-M-TF4-TEXT2-s0,EduContent,255,126,49.41
+PathMMU,D1-M-TF4-TEXT2-s0,PathCLS,177,164,92.66
+PathMMU,D1-M-TF4-TEXT2-s0,Atlas,208,122,58.65

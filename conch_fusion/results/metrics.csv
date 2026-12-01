@@ -1,0 +1,9 @@
+dataset,model,setting,run,measure,questions,correct,score_pct,value_basis
+PathVQA,CONCH,Text only,P-T0-s0,Normalized exact match,6719,3218,47.89,Question counts
+PathVQA,CONCH,Global fusion,P-G1-s0,Normalized exact match,6719,3822,56.88,Question counts
+PathVQA,CONCH,Four-block fusion,B2-P-TF4-s0,Normalized exact match,6719,4263,63.45,Question counts
+PathVQA,CONCH,Five-view ensemble,C2-P-ENS-s0,Normalized exact match,6719,4284,63.76,Question counts
+PathMMU,CONCH,Text only,M-T0-s0,Option accuracy,1165,415,35.62,Question counts
+PathMMU,CONCH,Global fusion,M-G1-s0,Option accuracy,1165,590,50.64,Question counts
+PathMMU,CONCH,Four-block fusion,B1-M-TF4-s0,Option accuracy,1165,634,54.42,Question counts
+PathMMU,CONCH,Text-block tuning,D1-M-TF4-TEXT2-s0,Option accuracy,1165,640,54.94,Question counts
