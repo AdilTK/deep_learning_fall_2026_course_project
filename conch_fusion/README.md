@@ -14,6 +14,10 @@ This repository contains the CONCH fusion experiments for pathology visual quest
 
 The ensemble answered 4,284 of 6,719 PathVQA questions correctly. The text-tuned model answered 640 of 1,165 questions correctly on the project’s PathMMU test split. [Main results](results/metrics.csv) · [All 33 CONCH runs](results/all_runs.csv) · [Results plot](results/test_accuracy.png) · [Paired comparisons](results/paired_comparisons.csv)
 
+## Training hardware
+
+The CONCH experiments ran on a MacBook Pro with an Apple M5 Pro (18-core CPU, 20-core GPU) and 48 GB of unified memory. Training used the Apple GPU through PyTorch’s MPS backend.
+
 ## Setup
 
 Use Python 3.12, Git and Make. Run the following from this folder.
